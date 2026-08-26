@@ -59,7 +59,3 @@ Ele lê os textos de forma espacial, agrupa linhas de texto alinhadas, interpret
 > **Plugin em C# (.NET) para AutoCAD que automatiza a extração de tabelas de armaduras de arquivos DWG diretamente para planilhas Excel formatadas e organizadas por elementos estruturais.**
 
 ---
-
-### Dica para o seu GitHub:
-
-Lembre-se de criar um arquivo `.gitignore` selecionando o template do **VisualStudio** antes de subir o código, para que pastas temporárias como `bin/` e `obj/` fiquem de fora do repositório público ou privado da empresa.
